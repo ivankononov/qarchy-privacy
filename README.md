@@ -1,5 +1,6 @@
 # Qarchy — privacy policy
 
-Privacy policy of the Qarchy app (income and expense tracker for Android).
+Privacy policy and terms of use of the Qarchy app (income and expense tracker for Android).
 
-Page: https://ivankononov.github.io/qarchy-privacy/
+Privacy policy: https://ivankononov.github.io/qarchy-privacy/
+Terms of use: https://ivankononov.github.io/qarchy-privacy/terms/
